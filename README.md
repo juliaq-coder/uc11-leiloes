@@ -9,3 +9,4 @@ Ele permite o cadastro de novos produtos, consulta de produtos existentes e acom
 - NetBeans (IDE para desenvolvimento)
 
 Autor: Júlia Quadros
+Atualização do README para documentação do projeto.
