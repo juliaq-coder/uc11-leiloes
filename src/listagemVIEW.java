@@ -11,6 +11,8 @@ import javax.swing.table.DefaultTableModel;
  *
  * @author Adm
  */
+
+// Listagem de produtos implementada
 public class listagemVIEW extends javax.swing.JFrame {
 
     /**
